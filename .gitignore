@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.angular/
+.git/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+*.zip
+ci-cd-pages.backup.txt
